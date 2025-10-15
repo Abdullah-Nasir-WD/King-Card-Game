@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>King Card Game</h1>
+    <h3>Find the King card to win the game!</h3>
+
+    <div class="card" id="card-1" onclick="changeImg(1)">
+    <div class="card-inner">
+        <div class="card-front">
+        <img src="Assets/Card Back.png" alt="Card Back" />
+        </div>
+        <div class="card-back">
+        <img id="img-1" src="Assets/Card Back.png" alt="Card Face" />
+        </div>
+    </div>
+    </div>
+
+    <div class="card" id="card-2" onclick="changeImg(2)">
+    <div class="card-inner">
+        <div class="card-front">
+        <img src="Assets/Card Back.png" alt="Card Back" />
+        </div>
+        <div class="card-back">
+        <img id="img-2" src="Assets/Card Back.png" alt="Card Face" />
+        </div>
+    </div>
+    </div>
+
+    <div class="card" id="card-3" onclick="changeImg(3)">
+    <div class="card-inner">
+        <div class="card-front">
+        <img src="Assets/Card Back.png" alt="Card Back" />
+        </div>
+        <div class="card-back">
+        <img id="img-3" src="Assets/Card Back.png" alt="Card Face" />
+        </div>
+    </div>
+    </div>
+
+    <p id="message"></p>
+    <button onclick="restart()">Restart</button>
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
